@@ -1,0 +1,6 @@
+temperature,humidity,wind_speed,rainfall
+32,70,12,0
+30,80,15,5
+28,90,20,60
+35,65,10,0
+26,92,25,120
